@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Rust / Tauri Build Artifacts
+/target/
+Cargo.lock
+
+# Optional: If you ever use environment variables in the backend
+.env
+.env.*
