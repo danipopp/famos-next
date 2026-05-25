@@ -1,5 +1,7 @@
 use std::collections::HashMap;
 
+pub mod impls;
+
 /// Represents a single data point from a vehicle log.
 /// Encapsulates the state of a specific moment in time.
 #[derive(Debug, Clone)]
